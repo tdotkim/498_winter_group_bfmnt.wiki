@@ -13,4 +13,5 @@ wpgt | The peak wind gust in km/h | Float64
 pres | The average sea-level air pressure in hPa | Float64
 tsun | The one hour sunshine total in minutes (m) | Float64
 coco | The weather condition code | Float64
+temp_f | The air temperature in °F | Float64
 
